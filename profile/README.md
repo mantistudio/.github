@@ -1,15 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./branding/banner/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./branding/banner/banner-light.svg">
-  <img alt="Mantis" src="./branding/banner/banner-dark.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./branding/banner/mantis-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./branding/banner/mantis-banner-light.svg">
+  <img alt="Mantis" src="./branding/banner/mantis-banner-dark.png" width="100%">
 </picture>
 
 <br>
 <br>
 
-*Two brothers from Argentina, building in the open.*
-
-Developer tools, experiments with AI agents and weekend ideas that sometimes grow up. Everything we make lives here.
+Mantis is a small studio from Argentina. We are developers who like to build open source tools, experiments with AI and projects that start as a weekend idea.
 
 <br>
 
